@@ -33,12 +33,21 @@ declare module '@apiverve/airquality' {
       sulfurdioxide:     number | null;
       usEpaIndex:        number | null;
       gbDefraIndex:      number | null;
+      location:          Location;
       aqi:               number | null;
       aqiCategory:       null | string;
       dominantPollutant: null | string;
       pollutantAqi:      PollutantAqi;
       recommendation:    null | string;
       city:              null | string;
+  }
+  
+  interface Location {
+      name:    null | string;
+      region:  null | string;
+      country: null | string;
+      lat:     number | null;
+      lon:     number | null;
   }
   
   interface PollutantAqi {
