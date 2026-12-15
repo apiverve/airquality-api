@@ -39,7 +39,7 @@ namespace APIVerve.API.AirQuality
         public double? Pm10 { get; set; }
 
         [JsonProperty("carbonMonoxide")]
-        public double? CarbonMonoxide { get; set; }
+        public long? CarbonMonoxide { get; set; }
 
         [JsonProperty("ozone")]
         public long? Ozone { get; set; }
@@ -55,6 +55,9 @@ namespace APIVerve.API.AirQuality
 
         [JsonProperty("gbDefraIndex")]
         public long? GbDefraIndex { get; set; }
+
+        [JsonProperty("location")]
+        public Location Location { get; set; }
 
         [JsonProperty("aqi")]
         public long? Aqi { get; set; }
@@ -73,6 +76,24 @@ namespace APIVerve.API.AirQuality
 
         [JsonProperty("city")]
         public string City { get; set; }
+    }
+
+    public partial class Location
+    {
+        [JsonProperty("name")]
+        public string Name { get; set; }
+
+        [JsonProperty("region")]
+        public string Region { get; set; }
+
+        [JsonProperty("country")]
+        public string Country { get; set; }
+
+        [JsonProperty("lat")]
+        public double? Lat { get; set; }
+
+        [JsonProperty("lon")]
+        public double? Lon { get; set; }
     }
 
     public partial class PollutantAqi
