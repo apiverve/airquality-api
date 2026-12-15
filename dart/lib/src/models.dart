@@ -64,6 +64,7 @@ class AirqualityData {
   num? sulfurdioxide;
   num? usEpaIndex;
   num? gbDefraIndex;
+  AirqualityDataLocation? location;
   num? aqi;
   String? aqiCategory;
   String? dominantPollutant;
@@ -80,6 +81,7 @@ class AirqualityData {
     this.sulfurdioxide,
     this.usEpaIndex,
     this.gbDefraIndex,
+    this.location,
     this.aqi,
     this.aqiCategory,
     this.dominantPollutant,
@@ -97,12 +99,37 @@ class AirqualityData {
       sulfurdioxide: json['sulfurdioxide'],
       usEpaIndex: json['usEpaIndex'],
       gbDefraIndex: json['gbDefraIndex'],
+      location: json['location'] != null ? AirqualityDataLocation.fromJson(json['location']) : null,
       aqi: json['aqi'],
       aqiCategory: json['aqiCategory'],
       dominantPollutant: json['dominantPollutant'],
       pollutantAqi: json['pollutantAqi'] != null ? AirqualityDataPollutantaqi.fromJson(json['pollutantAqi']) : null,
       recommendation: json['recommendation'],
       city: json['city'],
+    );
+}
+
+class AirqualityDataLocation {
+  String? name;
+  String? region;
+  String? country;
+  num? lat;
+  num? lon;
+
+  AirqualityDataLocation({
+    this.name,
+    this.region,
+    this.country,
+    this.lat,
+    this.lon,
+  });
+
+  factory AirqualityDataLocation.fromJson(Map<String, dynamic> json) => AirqualityDataLocation(
+      name: json['name'],
+      region: json['region'],
+      country: json['country'],
+      lat: json['lat'],
+      lon: json['lon'],
     );
 }
 

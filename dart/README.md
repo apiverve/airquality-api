@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_airquality: ^1.2.7
+  apiverve_airquality: ^1.2.8
 ```
 
 Then run:
@@ -53,24 +53,31 @@ void main() async {
   "status": "ok",
   "error": null,
   "data": {
-    "pm2_5": 16.75,
-    "pm10": 18.85,
-    "carbonMonoxide": 387.85,
-    "ozone": 9,
-    "nitrogenDioxide": 38.55,
-    "sulfurdioxide": 5.95,
+    "pm2_5": 17.1,
+    "pm10": 19.5,
+    "carbonMonoxide": 284,
+    "ozone": 26,
+    "nitrogenDioxide": 37.3,
+    "sulfurdioxide": 2.2,
     "usEpaIndex": 2,
     "gbDefraIndex": 2,
-    "aqi": 65,
+    "location": {
+      "name": "San Francisco",
+      "region": "California",
+      "country": "United States of America",
+      "lat": 37.726,
+      "lon": -122.448
+    },
+    "aqi": 66,
     "aqiCategory": "Moderate",
     "dominantPollutant": "pm2_5",
     "pollutantAqi": {
-      "pm2_5": 65,
-      "pm10": 17,
-      "ozone": 4,
-      "carbonMonoxide": 3,
-      "sulfurdioxide": 3,
-      "nitrogenDioxide": 19
+      "pm2_5": 66,
+      "pm10": 18,
+      "ozone": 12,
+      "carbonMonoxide": 2,
+      "sulfurdioxide": 0,
+      "nitrogenDioxide": 18
     },
     "recommendation": "The air quality in San Francisco is moderate. It is generally safe to go outside, but unusually sensitive individuals may experience health effects.",
     "city": "San Francisco"
